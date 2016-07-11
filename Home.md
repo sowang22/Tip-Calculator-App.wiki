@@ -9,7 +9,7 @@ Welcome to the Tip-Calculator-App wiki!
     * [External services](#external-services)
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
+    * [Week 1](#Get layout planned)
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
