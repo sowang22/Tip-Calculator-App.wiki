@@ -9,7 +9,7 @@ Welcome to the Tip-Calculator-App wiki!
     * [External services](#external-services)
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#Get layout planned)
+    * [Week 1](#week-1)
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
@@ -21,13 +21,13 @@ Welcome to the Tip-Calculator-App wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+[Calculates the tip and final bill of a meal]
 
 #### Audience
-[who is this app targeting?]
+[General Audience - anyone who wants to go out to eat ]
 
 #### Experience
-[how will your users interact with this app?]
+[They will select a percentage to tip and then click the calculate button to see the result]
 
 [Back to top ^](#)
 
@@ -36,21 +36,21 @@ Welcome to the Tip-Calculator-App wiki!
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* [1 main screen]
 
 #### External services
-* [list which APIs or external services will your app use?]
+* [none]
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * [Single View]
 * View Controllers
-  * [list all view controllers you will need]
+  * [1 main view controller]
 * Other Classes
-  * [list any other classes you will need]
+  * [none]
 
 #### Data models
-* [list all Parse data models your app will need]
+* [none]
 
 [Back to top ^](#)
 
@@ -60,25 +60,25 @@ Welcome to the Tip-Calculator-App wiki!
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
-* [goals for the week]
+_planning your app_
+* [get function and layout built]
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* [finish UI]
 
 #### Week 3
-* [goals for the week]
+* [code the function]
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* [add extra UI features]
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* [test for loopholes, polish UI]
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* [final polishing, submit to App Store]
 
 [Back to top ^](#)
